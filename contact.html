@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Nandiniclicks | Get in Touch</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#0A0F1E',
+                        navyLight: '#141B2D',
+                        accent: '#D4A53A',
+                        accentDark: '#B8892C',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-navy text-white">
+    <!-- Sticky Header (same as other pages) -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center space-x-3">
+                    <img src="logo.png" alt="Nandiniclicks Logo" class="h-12 w-auto">
+                    <span class="text-xl font-bold hidden sm:block">Nandiniclicks</span>
+                </a>
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link text-white/80 hover:text-accent transition-colors">Home</a>
+                    <a href="about.html" class="nav-link text-white/80 hover:text-accent transition-colors">About</a>
+                    <a href="services.html" class="nav-link text-white/80 hover:text-accent transition-colors">Services</a>
+                    <a href="projects.html" class="nav-link text-white/80 hover:text-accent transition-colors">Projects</a>
+                    <a href="blog.html" class="nav-link text-white/80 hover:text-accent transition-colors">Blog</a>
+                    <a href="contact.html" class="nav-link text-accent">Contact Us</a>
+                </nav>
+                <div class="hidden md:block">
+                    <button onclick="openConsultModal()" class="bg-accent text-navy font-semibold px-6 py-2.5 rounded-full hover:bg-accentDark transition-all transform hover:scale-105 shadow-lg shadow-accent/25">
+                        Book Free Consultant
+                    </button>
+                </div>
+                <button id="mobileMenuBtn" class="md:hidden text-white p-2" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden bg-navyLight/95 backdrop-blur-lg border-t border-white/10">
+            <nav class="flex flex-col p-4 space-y-4">
+                <a href="index.html" class="text-white/80 hover:text-accent transition-colors py-2" onclick="toggleMobileMenu()">Home</a>
+                <a href="about.html" class="text-white/80 hover:text-accent transition-colors py-2" onclick="toggleMobileMenu()">About</a>
+                <a href="services.html" class="text-white/80 hover:text-accent transition-colors py-2" onclick="toggleMobileMenu()">Services</a>
+                <a href="projects.html" class="text-white/80 hover:text-accent transition-colors py-2" onclick="toggleMobileMenu()">Projects</a>
+                <a href="blog.html" class="text-white/80 hover:text-accent transition-colors py-2" onclick="toggleMobileMenu()">Blog</a>
+                <a href="contact.html" class="text-white/80 hover:text-accent transition-colors py-2" onclick="toggleMobileMenu()">Contact</a>
+                <button onclick="openConsultModal(); toggleMobileMenu();" class="bg-accent text-navy font-semibold px-6 py-3 rounded-full hover:bg-accentDark transition-all mt-2">
+                    Book Free Consultant
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pt-28">
+        <!-- Page Header -->
+        <section class="max-w-7xl mx-auto px-4 py-12 text-center animate-on-scroll">
+            <h1 class="text-4xl md:text-5xl font-bold">Get in <span class="text-accent">Touch</span></h1>
+            <p class="text-white/70 text-lg max-w-2xl mx-auto mt-4">We'd love to hear from you. Reach out for any inquiries, collaborations, or just to say hello.</p>
+        </section>
+
+        <!-- Contact Info + Form -->
+        <section class="max-w-7xl mx-auto px-4 py-12">
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Left Side: Company Details & Contact Methods -->
+                <div class="space-y-8 animate-on-scroll">
+                    <!-- Company Info Card -->
+                    <div class="glassmorphism-card p-8 rounded-3xl">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-12 h-12 bg-accent/20 rounded-full flex items-center justify-center">
+                                <i class="fas fa-building text-accent text-xl"></i>
+                            </div>
+                            <div>
+                                <h2 class="text-2xl font-bold">Nandiniclicks</h2>
+                                <p class="text-white/60 text-sm">AI-Driven Digital Growth Agency</p>
+                            </div>
+                        </div>
+                        <p class="text-white/70 mb-6">We specialize in AI-powered marketing, web design, and automation to help businesses scale faster.</p>
+                        <div class="space-y-3 text-white/80">
+                            <div class="flex items-center gap-3"><i class="fas fa-map-marker-alt text-accent w-5"></i> 123 Digital Avenue, Tech Park, Bangalore - 560001, India</div>
+                            <div class="flex items-center gap-3"><i class="fas fa-envelope text-accent w-5"></i> hello@nandiniclicks.com</div>
+                            <div class="flex items-center gap-3"><i class="fas fa-phone-alt text-accent w-5"></i> +91 98765 43210</div>
+                            <div class="flex items-center gap-3"><i class="fas fa-clock text-accent w-5"></i> Mon - Fri: 9:00 AM – 6:00 PM (IST)</div>
+                        </div>
+                    </div>
+
+                    <!-- WhatsApp & Call Options -->
+                    <div class="glassmorphism-card p-8 rounded-3xl">
+                        <h3 class="text-xl font-bold mb-4 flex items-center gap-2"><i class="fab fa-whatsapp text-accent"></i> Connect on WhatsApp</h3>
+                        <p class="text-white/60 text-sm mb-4">Chat with our team instantly or give us a call.</p>
+                        <div class="flex flex-wrap gap-4">
+                            <a href="https://wa.me/919876543210?text=Hello%20Nandiniclicks%2C%20I%20need%20assistance" target="_blank" class="bg-green-600 hover:bg-green-700 px-6 py-3 rounded-full flex items-center gap-2 transition-all"><i class="fab fa-whatsapp text-xl"></i> WhatsApp Chat</a>
+                            <a href="tel:+919876543210" class="border border-white/30 hover:border-accent px-6 py-3 rounded-full flex items-center gap-2 transition-all"><i class="fas fa-phone-alt"></i> Call Us Now</a>
+                        </div>
+                        <p class="text-white/40 text-xs mt-4">Response time: within 2 hours during business hours.</p>
+                    </div>
+
+                    <!-- Social Media Links -->
+                    <div class="glassmorphism-card p-8 rounded-3xl">
+                        <h3 class="text-xl font-bold mb-4">Follow Us</h3>
+                        <div class="flex gap-4">
+                            <a href="#" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-accent hover:text-navy transition-all"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-accent hover:text-navy transition-all"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-accent hover:text-navy transition-all"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-accent hover:text-navy transition-all"><i class="fab fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side: Lead Form -->
+                <div class="animate-on-scroll">
+                    <div class="glassmorphism-card p-8 rounded-3xl">
+                        <h3 class="text-2xl font-bold mb-2">Send us a Message</h3>
+                        <p class="text-white/60 text-sm mb-6">Fill out the form and we'll get back to you within 24 hours.</p>
+                        <form id="contactForm" onsubmit="handleContactSubmit(event)">
+                            <div class="grid sm:grid-cols-2 gap-4 mb-4">
+                                <div>
+                                    <label class="block text-white/60 text-sm mb-1">Full Name *</label>
+                                    <input type="text" name="name" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-white/30 focus:border-accent focus:outline-none transition-all" placeholder="John Doe">
+                                </div>
+                                <div>
+                                    <label class="block text-white/60 text-sm mb-1">Email Address *</label>
+                                    <input type="email" name="email" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-white/30 focus:border-accent focus:outline-none transition-all" placeholder="john@company.com">
+                                </div>
+                            </div>
+                            <div class="mb-4">
+                                <label class="block text-white/60 text-sm mb-1">Phone Number</label>
+                                <input type="tel" name="phone" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-white/30 focus:border-accent focus:outline-none transition-all" placeholder="+91 98765 43210">
+                            </div>
+                            <div class="mb-4">
+                                <label class="block text-white/60 text-sm mb-1">Service Interested In</label>
+                                <select name="service" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:border-accent focus:outline-none transition-all">
+                                    <option value="" class="bg-navy">Select a service</option>
+                                    <option class="bg-navy">SEO Optimization</option>
+                                    <option class="bg-navy">Performance Ads (Google/Meta)</option>
+                                    <option class="bg-navy">LinkedIn B2B Lead Gen</option>
+                                    <option class="bg-navy">Website Design (UI/UX)</option>
+                                    <option class="bg-navy">E-commerce Development</option>
+                                    <option class="bg-navy">AI Workflow Automation</option>
+                                    <option class="bg-navy">Custom Chatbots</option>
+                                    <option class="bg-navy">AI Content Tools</option>
+                                    <option class="bg-navy">Other / Not Sure</option>
+                                </select>
+                            </div>
+                            <div class="mb-6">
+                                <label class="block text-white/60 text-sm mb-1">Message *</label>
+                                <textarea name="message" rows="4" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-white/30 focus:border-accent focus:outline-none transition-all resize-none" placeholder="Tell us about your project or inquiry..."></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-accent text-navy font-semibold py-4 rounded-xl hover:bg-accentDark transition-all transform hover:scale-[1.02] shadow-lg shadow-accent/25 flex items-center justify-center gap-2">
+                                <span>Send Message</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                            <p class="text-white/40 text-xs text-center mt-4">We respect your privacy. Your information is safe with us.</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Optional Map Section (Google Maps placeholder) -->
+        <section class="max-w-7xl mx-auto px-4 py-12 animate-on-scroll">
+            <div class="glassmorphism-card p-4 rounded-3xl">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.042189322623!2d77.59456007494535!3d12.97159858734861!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1670c9b44e6d%3A0xf8dfc3e8517e4fe0!2sBengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin" 
+                    width="100%" 
+                    height="300" 
+                    style="border:0; border-radius: 1rem;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (same as other pages) -->
+    <footer class="py-16 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div><a href="index.html" class="flex items-center space-x-3 mb-4"><img src="logo.png" alt="Logo" class="h-10 w-auto"><span class="text-xl font-bold">Nandiniclicks</span></a><p class="text-white/60 text-sm">AI-powered digital growth agency.</p><div class="flex gap-3 mt-4"><a href="#" class="w-8 h-8 bg-white/5 rounded-full flex items-center justify-center hover:bg-accent hover:text-navy"><i class="fab fa-linkedin-in"></i></a><a href="#" class="w-8 h-8 bg-white/5 rounded-full flex items-center justify-center hover:bg-accent hover:text-navy"><i class="fab fa-instagram"></i></a><a href="#" class="w-8 h-8 bg-white/5 rounded-full flex items-center justify-center hover:bg-accent hover:text-navy"><i class="fab fa-twitter"></i></a></div></div>
+                <div><h4 class="font-semibold mb-4">Services</h4><ul class="space-y-2 text-white/60 text-sm"><li><a href="services.html" class="hover:text-accent">SEO & Ads</a></li><li><a href="services.html" class="hover:text-accent">Website Design</a></li><li><a href="services.html" class="hover:text-accent">AI Automation</a></li></ul></div>
+                <div><h4 class="font-semibold mb-4">Company</h4><ul class="space-y-2 text-white/60 text-sm"><li><a href="about.html" class="hover:text-accent">About Us</a></li><li><a href="projects.html" class="hover:text-accent">Case Studies</a></li><li><a href="blog.html" class="hover:text-accent">Blog</a></li><li><a href="contact.html" class="hover:text-accent">Contact Us</a></li></ul></div>
+                <div><h4 class="font-semibold mb-4">Stay Updated</h4><p class="text-white/60 text-sm mb-4">Get the latest marketing insights.</p><form onsubmit="handleNewsletterSubmit(event)" class="flex gap-2"><input type="email" placeholder="Enter your email" required class="flex-1 bg-white/5 border border-white/10 rounded-lg px-4 py-2 text-white text-sm"><button type="submit" class="bg-accent text-navy px-4 py-2 rounded-lg"><i class="fas fa-paper-plane"></i></button></form></div>
+            </div>
+            <div class="pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4"><p class="text-white/40 text-sm">© 2025 Nandiniclicks. All rights reserved.</p><div class="flex gap-6 text-white/40 text-sm"><a href="#" class="hover:text-accent">Privacy Policy</a><a href="#" class="hover:text-accent">Terms of Service</a></div></div>
+        </div>
+    </footer>
+
+    <!-- Modals (Free Audit & Consultant Booking) - same as before -->
+    <div id="leadModal" class="fixed inset-0 z-[100] hidden"><div class="absolute inset-0 bg-black/70 backdrop-blur-sm" onclick="closeLeadModal()"></div><div class="absolute inset-0 flex items-center justify-center p-4"><div class="glassmorphism-card w-full max-w-md rounded-3xl p-8 relative"><button onclick="closeLeadModal()" class="absolute top-4 right-4 text-white/60 hover:text-white"><i class="fas fa-times text-xl"></i></button><div class="text-center mb-6"><div class="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-gift text-3xl text-accent"></i></div><h3 class="text-2xl font-bold mb-2">🎉 Free Digital Audit</h3><p class="text-white/60 text-sm">Get a comprehensive analysis of your website's SEO, UX, and conversion potential — absolutely free!</p></div><form id="leadForm" onsubmit="handleLeadSubmit(event)"><div class="space-y-4"><div><input type="text" name="name" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white" placeholder="Your Name"></div><div><input type="email" name="email" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white" placeholder="Your Email"></div><div><input type="url" name="website" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white" placeholder="Your Website (optional)"></div><button type="submit" class="w-full bg-accent text-navy font-semibold py-4 rounded-xl">Get My Free Audit →</button></div></form><p class="text-center text-white/40 text-xs mt-4">No spam. Unsubscribe anytime.</p></div></div></div>
+
+    <div id="consultModal" class="fixed inset-0 z-[100] hidden"><div class="absolute inset-0 bg-black/70 backdrop-blur-sm" onclick="closeConsultModal()"></div><div class="absolute inset-0 flex items-center justify-center p-4"><div class="glassmorphism-card w-full max-w-lg rounded-3xl p-8 relative"><button onclick="closeConsultModal()" class="absolute top-4 right-4 text-white/60 hover:text-white"><i class="fas fa-times text-xl"></i></button><div class="text-center mb-6"><h3 class="text-2xl font-bold mb-2">Book Your Free Consultant</h3><p class="text-white/60 text-sm">Schedule a 30-minute strategy session with our experts.</p></div><form id="consultForm" onsubmit="handleConsultSubmit(event)"><div class="space-y-4"><div><input type="text" name="name" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white" placeholder="Full Name *"></div><div><input type="email" name="email" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white" placeholder="Email Address *"></div><div><select name="service" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white"><option value="">Select a service</option><option>SEO Optimization</option><option>Performance Ads</option><option>LinkedIn Optimization</option><option>Website Design</option><option>E-commerce</option><option>AI Workflow Automation</option><option>Custom Chatbots</option></select></div><div><textarea name="message" rows="3" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white" placeholder="Tell us about your project..."></textarea></div><button type="submit" class="w-full bg-accent text-navy font-semibold py-4 rounded-xl">Schedule My Session</button></div></form><p class="text-center text-white/40 text-xs mt-4">🔒 Your information is secure.</p></div></div></div>
+
+    <div id="successToast" class="fixed bottom-8 right-8 z-[110] hidden"><div class="bg-green-500/90 backdrop-blur-lg text-white px-6 py-4 rounded-xl shadow-2xl flex items-center gap-3"><i class="fas fa-check-circle text-xl"></i><div><div class="font-semibold">Success!</div><div class="text-sm opacity-80">We'll be in touch soon.</div></div></div></div>
+
+    <script>
+        // Sticky header & mobile menu
+        const header = document.getElementById('header');
+        function handleScroll() { window.scrollY > 50 ? header.classList.add('bg-navy/95', 'backdrop-blur-lg', 'shadow-xl') : header.classList.remove('bg-navy/95', 'backdrop-blur-lg', 'shadow-xl'); }
+        window.addEventListener('scroll', handleScroll); handleScroll();
+        function toggleMobileMenu() { const menu = document.getElementById('mobileMenu'); const btn = document.getElementById('mobileMenuBtn'); menu.classList.toggle('hidden'); btn.innerHTML = menu.classList.contains('hidden') ? '<i class="fas fa-bars text-2xl"></i>' : '<i class="fas fa-times text-2xl"></i>'; }
+        function openConsultModal() { document.getElementById('consultModal').classList.remove('hidden'); document.body.style.overflow = 'hidden'; }
+        function closeConsultModal() { document.getElementById('consultModal').classList.add('hidden'); document.body.style.overflow = ''; }
+        function closeLeadModal() { document.getElementById('leadModal').classList.add('hidden'); document.body.style.overflow = ''; }
+        let leadModalShown = false;
+        setTimeout(() => { if (!leadModalShown && !sessionStorage.getItem('leadModalShown')) { document.getElementById('leadModal').classList.remove('hidden'); document.body.style.overflow = 'hidden'; leadModalShown = true; sessionStorage.setItem('leadModalShown', 'true'); } }, 5000);
+        const GOOGLE_SHEETS_WEBHOOK_URL = 'YOUR_GOOGLE_APPS_SCRIPT_WEBHOOK_URL';
+        async function submitToGoogleSheets(formData, formType) { const data = { formType, timestamp: new Date().toISOString(), ...formData }; console.log('Ready for webhook:', data); }
+        function handleLeadSubmit(e) { e.preventDefault(); const data = Object.fromEntries(new FormData(e.target).entries()); submitToGoogleSheets(data, 'Free Digital Audit'); closeLeadModal(); showSuccessToast(); e.target.reset(); }
+        function handleConsultSubmit(e) { e.preventDefault(); const data = Object.fromEntries(new FormData(e.target).entries()); submitToGoogleSheets(data, 'Book Free Consultant'); closeConsultModal(); showSuccessToast(); e.target.reset(); }
+        function handleNewsletterSubmit(e) { e.preventDefault(); const data = Object.fromEntries(new FormData(e.target).entries()); submitToGoogleSheets(data, 'Newsletter'); showSuccessToast(); e.target.reset(); }
+        function handleContactSubmit(e) { e.preventDefault(); const data = Object.fromEntries(new FormData(e.target).entries()); submitToGoogleSheets(data, 'Contact Form'); showSuccessToast(); e.target.reset(); }
+        function showSuccessToast() { const toast = document.getElementById('successToast'); toast.classList.remove('hidden'); setTimeout(() => toast.classList.add('hidden'), 4000); }
+        // Scroll animations
+        document.querySelectorAll('.animate-on-scroll').forEach(el => { el.style.opacity = '0'; el.style.transform = 'translateY(30px)'; el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out'; });
+        function handleScrollAnimations() { document.querySelectorAll('.animate-on-scroll').forEach(el => { if (el.getBoundingClientRect().top < window.innerHeight - 100) { el.classList.add('animate__fadeInUp'); el.style.opacity = '1'; el.style.transform = 'translateY(0)'; } }); }
+        window.addEventListener('scroll', handleScrollAnimations); window.addEventListener('load', handleScrollAnimations);
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeLeadModal(); closeConsultModal(); } });
+    </script>
+</body>
+</html>

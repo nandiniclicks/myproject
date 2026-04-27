@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Nandiniclicks | AI + Marketing Agency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script>tailwind.config = { theme: { extend: { colors: { navy: '#0A0F1E', navyLight: '#141B2D', accent: '#FFEB3B', accentDark: '#F5C800' } } } }</script>
+</head>
+<body class="bg-navy text-white">
+    <!-- Sticky Header (identical to index.html) -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center space-x-3"><img src="logo.png" class="h-12 w-auto"><span class="text-xl font-bold hidden sm:block">Nandiniclicks</span></a>
+                <nav class="hidden md:flex items-center space-x-8"><a href="index.html" class="nav-link text-white/80 hover:text-accent">Home</a><a href="about.html" class="nav-link text-accent">About</a><a href="services.html" class="nav-link text-white/80 hover:text-accent">Services</a><a href="projects.html" class="nav-link text-white/80 hover:text-accent">Projects</a><a href="blog.html" class="nav-link text-white/80 hover:text-accent">Blog</a><a href="contact.html" class="nav-link text-white/80 hover:text-accent">Contact Us</a></nav>
+                <div class="hidden md:block"><button onclick="openConsultModal()" class="bg-accent text-navy font-semibold px-6 py-2.5 rounded-full hover:bg-accentDark transition-all">Book Free Consultant</button></div>
+                <button id="mobileMenuBtn" class="md:hidden text-white p-2" onclick="toggleMobileMenu()"><i class="fas fa-bars text-2xl"></i></button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden bg-navyLight/95 backdrop-blur-lg border-t border-white/10"><nav class="flex flex-col p-4 space-y-4"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a><button onclick="openConsultModal(); toggleMobileMenu();" class="bg-accent text-navy py-3 rounded-full">Book Free Consultant</button></nav></div>
+    </header>
+
+    <main class="pt-28">
+        <section class="max-w-7xl mx-auto px-4 py-16">
+            <div class="text-center animate-on-scroll"><h1 class="text-4xl md:text-6xl font-bold">Where <span class="text-accent">Marketing Meets AI</span></h1><div class="w-24 h-1 bg-accent mx-auto mt-4 mb-6"></div><p class="text-white/70 text-lg max-w-3xl mx-auto">Nandiniclicks is a next-gen digital agency that blends creative marketing with powerful artificial intelligence.</p></div>
+        </section>
+        <section class="max-w-7xl mx-auto px-4 py-12">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="animate-on-scroll"><h2 class="text-3xl font-bold mb-4">Our <span class="text-accent">Mission</span></h2><p class="text-white/70 mb-4">To democratize AI-driven growth for businesses of all sizes. We believe that intelligent automation should not be a luxury — it's a necessity for scaling in the digital era.</p><p class="text-white/70">Since 2020, we've helped over 150 brands increase their online visibility, automate repetitive tasks, and unlock hidden revenue streams.</p><div class="mt-6 flex gap-4"><div><div class="text-2xl font-bold text-accent">150+</div><div class="text-sm">Projects</div></div><div><div class="text-2xl font-bold text-accent">98%</div><div class="text-sm">Retention</div></div><div><div class="text-2xl font-bold text-accent">24/7</div><div class="text-sm">Support</div></div></div></div>
+                <div class="glassmorphism-card p-8 rounded-3xl animate-on-scroll"><i class="fas fa-quote-left text-accent text-3xl mb-4"></i><p class="text-lg italic">"Nandiniclicks transformed our digital presence. Their AI chatbot alone saved us 40 hours per month."</p><div class="mt-4"><div class="font-bold">— Sarah Chen, CMO of TechFlow</div></div></div>
+            </div>
+        </section>
+        <section class="max-w-7xl mx-auto px-4 py-16">
+            <h2 class="text-3xl font-bold text-center mb-12">Our Core <span class="text-accent">Values</span></h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-6 glassmorphism-card rounded-2xl"><i class="fas fa-lightbulb text-4xl text-accent mb-4"></i><h3 class="text-xl font-bold mb-2">Innovation First</h3><p class="text-white/60">We constantly adopt the latest AI and marketing tech to keep you ahead.</p></div>
+                <div class="text-center p-6 glassmorphism-card rounded-2xl"><i class="fas fa-chart-line text-4xl text-accent mb-4"></i><h3 class="text-xl font-bold mb-2">Data-Driven</h3><p class="text-white/60">Every decision is backed by analytics, not guesswork.</p></div>
+                <div class="text-center p-6 glassmorphism-card rounded-2xl"><i class="fas fa-handshake text-4xl text-accent mb-4"></i><h3 class="text-xl font-bold mb-2">Partnership</h3><p class="text-white/60">We grow with you — your success is our success.</p></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (same as index.html) -->
+    <footer class="py-16 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div><a href="index.html" class="flex items-center space-x-3 mb-4"><img src="logo.png" class="h-10 w-auto"><span class="text-xl font-bold">Nandiniclicks</span></a><p class="text-white/60 text-sm">AI-powered digital growth agency.</p><div class="flex gap-3 mt-4"><a href="#" class="w-8 h-8 bg-white/5 rounded-full flex items-center justify-center hover:bg-accent hover:text-navy"><i class="fab fa-linkedin-in"></i></a><a href="#" class="w-8 h-8 bg-white/5 rounded-full flex items-center justify-center hover:bg-accent hover:text-navy"><i class="fab fa-instagram"></i></a><a href="#" class="w-8 h-8 bg-white/5 rounded-full flex items-center justify-center hover:bg-accent hover:text-navy"><i class="fab fa-twitter"></i></a></div></div>
+                <div><h4 class="font-semibold mb-4">Services</h4><ul class="space-y-2 text-white/60 text-sm"><li><a href="services.html">SEO & Ads</a></li><li><a href="services.html">Website Design</a></li><li><a href="services.html">AI Automation</a></li></ul></div>
+                <div><h4 class="font-semibold mb-4">Company</h4><ul class="space-y-2 text-white/60 text-sm"><li><a href="about.html">About Us</a></li><li><a href="projects.html">Case Studies</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+                <div><h4 class="font-semibold mb-4">Stay Updated</h4><form onsubmit="handleNewsletterSubmit(event)" class="flex gap-2"><input type="email" placeholder="Email" class="flex-1 bg-white/5 border rounded-lg px-4 py-2"><button type="submit" class="bg-accent text-navy px-4 py-2 rounded-lg"><i class="fas fa-paper-plane"></i></button></form></div>
+            </div>
+            <div class="pt-8 border-t text-center text-white/40 text-sm">© 2025 Nandiniclicks</div>
+        </div>
+    </footer>
+
+    <!-- Modals (same as index.html) -->
+    <div id="leadModal" class="fixed inset-0 z-[100] hidden"><div class="absolute inset-0 bg-black/70 backdrop-blur-sm" onclick="closeLeadModal()"></div><div class="absolute inset-0 flex items-center justify-center p-4"><div class="glassmorphism-card w-full max-w-md rounded-3xl p-8 relative"><button onclick="closeLeadModal()" class="absolute top-4 right-4 text-white/60 hover:text-white"><i class="fas fa-times text-xl"></i></button><div class="text-center mb-6"><div class="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-gift text-3xl text-accent"></i></div><h3 class="text-2xl font-bold mb-2">🎉 Free Digital Audit</h3><p class="text-white/60 text-sm">Get a comprehensive analysis of your website's SEO, UX, and conversion potential — absolutely free!</p></div><form id="leadForm" onsubmit="handleLeadSubmit(event)"><div class="space-y-4"><div><input type="text" name="name" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white" placeholder="Your Name"></div><div><input type="email" name="email" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white" placeholder="Your Email"></div><div><input type="url" name="website" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white" placeholder="Your Website (optional)"></div><button type="submit" class="w-full bg-accent text-navy font-semibold py-4 rounded-xl">Get My Free Audit →</button></div></form><p class="text-center text-white/40 text-xs mt-4">No spam. Unsubscribe anytime.</p></div></div></div>
+    <div id="consultModal" class="fixed inset-0 z-[100] hidden"><div class="absolute inset-0 bg-black/70 backdrop-blur-sm" onclick="closeConsultModal()"></div><div class="absolute inset-0 flex items-center justify-center p-4"><div class="glassmorphism-card w-full max-w-lg rounded-3xl p-8 relative"><button onclick="closeConsultModal()" class="absolute top-4 right-4 text-white/60 hover:text-white"><i class="fas fa-times text-xl"></i></button><div class="text-center mb-6"><h3 class="text-2xl font-bold mb-2">Book Your Free Consultant</h3><p class="text-white/60 text-sm">Schedule a 30-minute strategy session with our experts.</p></div><form id="consultForm" onsubmit="handleConsultSubmit(event)"><div class="space-y-4"><div><input type="text" name="name" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white" placeholder="Full Name *"></div><div><input type="email" name="email" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white" placeholder="Email Address *"></div><div><select name="service" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white"><option value="">Select a service</option><option>SEO Optimization</option><option>Performance Ads</option><option>LinkedIn Optimization</option><option>Website Design</option><option>E-commerce</option><option>AI Workflow Automation</option><option>Custom Chatbots</option></select></div><div><textarea name="message" rows="3" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white" placeholder="Tell us about your project..."></textarea></div><button type="submit" class="w-full bg-accent text-navy font-semibold py-4 rounded-xl">Schedule My Session</button></div></form><p class="text-center text-white/40 text-xs mt-4">🔒 Your information is secure.</p></div></div></div>
+    <div id="successToast" class="fixed bottom-8 right-8 z-[110] hidden"><div class="bg-green-500/90 backdrop-blur-lg text-white px-6 py-4 rounded-xl shadow-2xl flex items-center gap-3"><i class="fas fa-check-circle text-xl"></i><div><div class="font-semibold">Success!</div><div class="text-sm opacity-80">We'll be in touch soon.</div></div></div></div>
+
+    <script>
+        // Same script as index.html (copy exactly)
+        const header = document.getElementById('header');
+        function handleScroll() { window.scrollY > 50 ? header.classList.add('bg-navy/95', 'backdrop-blur-lg', 'shadow-xl') : header.classList.remove('bg-navy/95', 'backdrop-blur-lg', 'shadow-xl'); }
+        window.addEventListener('scroll', handleScroll); handleScroll();
+        function toggleMobileMenu() { const menu = document.getElementById('mobileMenu'); const btn = document.getElementById('mobileMenuBtn'); menu.classList.toggle('hidden'); btn.innerHTML = menu.classList.contains('hidden') ? '<i class="fas fa-bars text-2xl"></i>' : '<i class="fas fa-times text-2xl"></i>'; }
+        function openConsultModal() { document.getElementById('consultModal').classList.remove('hidden'); document.body.style.overflow = 'hidden'; }
+        function closeConsultModal() { document.getElementById('consultModal').classList.add('hidden'); document.body.style.overflow = ''; }
+        function closeLeadModal() { document.getElementById('leadModal').classList.add('hidden'); document.body.style.overflow = ''; }
+        let leadModalShown = false;
+        setTimeout(() => { if (!leadModalShown && !sessionStorage.getItem('leadModalShown')) { document.getElementById('leadModal').classList.remove('hidden'); document.body.style.overflow = 'hidden'; leadModalShown = true; sessionStorage.setItem('leadModalShown', 'true'); } }, 5000);
+        const GOOGLE_SHEETS_WEBHOOK_URL = 'YOUR_GOOGLE_APPS_SCRIPT_WEBHOOK_URL';
+        async function submitToGoogleSheets(formData, formType) { console.log('Webhook ready:', {formType, ...formData}); }
+        function handleLeadSubmit(e) { e.preventDefault(); const data = Object.fromEntries(new FormData(e.target).entries()); submitToGoogleSheets(data, 'Free Digital Audit'); closeLeadModal(); showSuccessToast(); e.target.reset(); }
+        function handleConsultSubmit(e) { e.preventDefault(); const data = Object.fromEntries(new FormData(e.target).entries()); submitToGoogleSheets(data, 'Book Free Consultant'); closeConsultModal(); showSuccessToast(); e.target.reset(); }
+        function handleNewsletterSubmit(e) { e.preventDefault(); const data = Object.fromEntries(new FormData(e.target).entries()); submitToGoogleSheets(data, 'Newsletter'); showSuccessToast(); e.target.reset(); }
+        function showSuccessToast() { const toast = document.getElementById('successToast'); toast.classList.remove('hidden'); setTimeout(() => toast.classList.add('hidden'), 4000); }
+        document.querySelectorAll('.animate-on-scroll').forEach(el => { el.style.opacity = '0'; el.style.transform = 'translateY(30px)'; el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out'; });
+        function handleScrollAnimations() { document.querySelectorAll('.animate-on-scroll').forEach(el => { if (el.getBoundingClientRect().top < window.innerHeight - 100) { el.classList.add('animate__fadeInUp'); el.style.opacity = '1'; el.style.transform = 'translateY(0)'; } }); }
+        window.addEventListener('scroll', handleScrollAnimations); window.addEventListener('load', handleScrollAnimations);
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeLeadModal(); closeConsultModal(); } });
+    </script>
+</body>
+</html>
